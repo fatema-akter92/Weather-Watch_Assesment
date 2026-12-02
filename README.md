@@ -9,14 +9,16 @@ A clean, lightweight weather lookup web application built with **React**, **Vite
 - **Responsive UI** — Minimal, mobile-friendly card layout styled with Tailwind CSS v4.
 - **Loading & Error States** — Clear feedback while fetching data, for invalid city names, or when a network error occurs.
 
+- ----------
+
 ## Tech Stack
+ [![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-5-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![OpenWeatherMap](https://img.shields.io/badge/API-OpenWeatherMap-orange?style=for-the-badge&logo=cloudflare&logoColor=white)](https://openweathermap.org/current)
 
-- **Frontend:** [React 18](https://react.dev/)
-- **Build Tool:** [Vite 5](https://vite.dev/)
-- **Styling:** [Tailwind CSS v4](https://tailwindcss.com/) (`@tailwindcss/vite`)
-- **API:** [OpenWeatherMap Current Weather Data API](https://openweathermap.org/current)
 
-
+----------
 ## Getting Started
 
 ### Prerequisites
